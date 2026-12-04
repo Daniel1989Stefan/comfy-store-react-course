@@ -1,0 +1,20 @@
+@import "tailwindcss";
+/* @plugin "daisyui"; */
+@plugin "daisyui" {
+  themes:
+    winter --default,
+    dracula --prefersdark;
+}
+/* DE PUS ACEST COD CAND SETAM DARK/LIGHT MODE */
+
+/* @plugin "daisyui" {
+  themes:
+    winter --default,
+    dracula;
+} */
+
+@layer components {
+  .align-element {
+    @apply mx-auto max-w-6xl px-8;
+  }
+}
